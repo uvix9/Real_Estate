@@ -1,0 +1,181 @@
+* {
+    background-color: #1b1b1b;
+}
+.Appartment {
+    height: 200vh;
+    width: 90vw;
+    margin-left: 5vw;
+    display: flex;
+    color: white;
+}
+.filters {
+    border: 1px solid #d79191;
+    border-radius: 2vw;
+    height: 95vh;
+    width: 20vw;
+    margin-left: 5vw;
+    margin-top: 4vh;
+    padding: 1vw;
+}
+.filters h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+.heading {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+.flats {
+    height: 200vh;
+    width: 70vw;
+    margin-left: 5vw;
+    padding: 2vw;
+}
+.flatcards {
+    display: flex; 
+    border: 1px solid #d79191;
+    border-radius: 1vw;
+    padding: 1vw;
+    gap: 1vw;
+}
+.flatcards h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+}
+.flatcards img {
+    width: 18vw;
+    border-radius: 0.7vw;
+}
+.appartbuttons button {
+    width: 18vw;
+    height: 5vh;
+}
+.details:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+.Boucher {
+    border: 2px solid #d79191;
+    color: #d79191;
+    border-radius: 1vw;
+    font-weight: 800;
+}
+.Contact {
+    border: 2px solid #d79191;
+    background-color: #d79191;
+    border-radius: 1vw;
+    color: white;
+    font-weight: 800;
+}
+.Boucher:hover {
+    background-color: #eed4d4;
+    cursor: pointer;
+    color: black;
+}
+.Contact:hover {
+    background-color: #ec7676;
+    border: 1px solid #ec7676;
+    cursor: pointer;
+}
+.filtercards select {
+    width:15vw;
+    height: 4vh;
+}
+.heading-container {
+    margin-left: 1.5vw;
+    color: rgb(112, 112, 112);
+}
+.heading-container-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 1.5vw;
+    gap: 0.5vw;
+    color: rgb(112, 112, 112);
+}
+.first-filter {
+    border: 1px solid grey;
+    padding: 0.5vw;
+    border-radius: 2vw;
+}
+
+/*  TABLET VIEW */
+@media (max-width: 1024px) {
+
+    .Appartment {
+        width: 95vw;
+        margin-left: 2.5vw;
+    }
+
+    .filters {
+        width: 28vw;
+        height: auto;
+    }
+
+    .flats {
+        width: 65vw;
+        margin-left: 2vw;
+    }
+
+    .flatcards {
+        flex-direction: column;
+    }
+
+    .flatcards img {
+        width: 100%;
+        height: auto;
+    }
+
+    .appartbuttons button {
+        width: 100%;
+    }
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+
+    
+    .filters {
+        display: none;
+    }
+
+    .Appartment {
+        width: 95vw;
+        margin-left: 2.5vw;
+    }
+
+    .flats {
+        width: 100vw;
+        margin-left: 0;
+        padding: 2vw;
+    }
+
+    .flatcards {
+        flex-direction: column;
+        gap: 3vw;
+    }
+
+    .flatcards img {
+        width: 100%;
+        border-radius: 2vw;
+    }
+
+    .appartbuttons {
+        display: flex;
+        flex-direction: column;
+        gap: 2vw;
+    }
+
+    .appartbuttons button {
+        width: 100%;
+        height: 6vh;
+    }
+
+    .heading-container-two {
+        grid-template-columns: 1fr 1fr;
+    }
+}

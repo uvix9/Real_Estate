@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #1b1b1b;
+}
+
+
+
+
+
+
+/* NAV CSS ================================================================*/
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100vw;
+    height: 7vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5vw;
+    background-color: #1b1b1b;
+}
+
+nav img {
+    width: 15vw;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 4vw;
+    color: rgb(178, 178, 178);
+}
+nav ul li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* TABLET */
+@media (max-width: 1024px) {
+    nav {
+        padding: 0 3vw;
+    }
+
+    nav ul {
+        gap: 3vw;
+    }
+
+    nav img {
+        width: 12vh;
+    }
+}
+
+/*  MOBILE */
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        height: auto;
+        padding: 1rem 0;
+        width: 118vw;
+    }
+
+    nav img {
+        display: none;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* COVER CSS ================================================================*/
+.hero {
+    background-image: url('img/MainPageCover.png') ;
+    size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    width: 100vw;
+    min-height: 100vh;
+}
+.hero-text {
+    position: absolute;
+    top: 45%;
+    left: 20%;
+    width: 30vw;
+    color: white;
+    background-color: rgb(27, 27, 27, 0);
+}
+.hero-text h1{
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    font-size: clamp(1.6rem, 2.2vw, 2.4rem);
+    background-color: rgb(27, 27, 27, 0);
+}
+.hero-text p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    background-color: rgb(27, 27, 27, 0);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .hero {
+        display: flex;
+        align-items: flex-end;
+        padding: 2rem;
+        background-size: cover;
+        background-position: right center;
+        min-height: 90vh;
+        width: 118vw;
+    }
+
+    .hero-text {
+        position: static;
+        transform: none;
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 1.4rem;
+        letter-spacing: 0.05em;
+    }
+
+    .hero-text p {
+        font-size: 0.8rem;
+    }
+}

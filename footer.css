@@ -1,0 +1,20 @@
+.footer img {
+    width: 70vw;
+    border-radius: 1vw;
+    margin-left: -5vw;
+}
+.footer {
+    width: 60vw;
+    margin-top: 5vh;
+}
+@media screen and (max-width: 600px) {
+.footer img {
+    width: 122vw;
+    border-radius: 2vw;
+    margin-left: -6vw;
+}
+.footer {
+    width: 60vw;
+    margin-top: 5vh;
+}
+}

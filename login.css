@@ -1,0 +1,250 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+
+body {
+    background: radial-gradient(circle, #2e2f6b, #172c4a, #050a16);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    width: 90vw;
+    height: 75vh;
+    max-width: 90vw;
+    border-radius: 1.5vh;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 2vh 4vh rgba(0, 0, 0, 0.5);
+}
+
+
+.imageside {
+    width: 45vw;
+    height: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url('img/loginpageimg.png');
+    background-size: cover;
+    background-position: center;
+    padding: 5vh 4vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.imageside h2 {
+    font-size: 6vh;
+    color: #ffffff;
+}
+
+.imageside p {
+    font-size: 2.3vh;
+    color: #e0e0e0;
+    font-style: italic;
+}
+
+
+.text {
+    width: 45vw;
+    height: 100%;
+    background: linear-gradient(135deg, #1c329f, #147e98);
+    padding: 5vh 4vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.text img {
+    width: 8vw;
+    margin-bottom: 3vh;
+}
+
+
+.inputtext {
+    width: 22vw;
+    height: 5vh;
+    margin: 1vh 0;
+    padding: 1vh 1vw;
+    border: none;
+    border-radius: 0.5vh;
+    outline: none;
+    font-size: 2vh;
+}
+
+
+button {
+    width: 22vw;
+    height: 5vh;
+    margin-top: 2vh;
+    background-color: #ffffff;
+    color: #1c329f;
+    border: none;
+    border-radius: 0.5vh;
+    font-weight: 600;
+    font-size: 2vh;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #d7e1fd;
+    transform: translateY(-0.3vh);
+}
+
+
+.loginspan {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.loginspan:hover {
+    color: #c7d4ff;
+    text-decoration: underline;
+}
+
+
+.others {
+    margin: 3vh 0 2vh;
+    font-size: 1.8vh;
+    letter-spacing: 0.4vh;
+    border-top: 0.2vh solid rgba(255,255,255,0.2);
+    width: 22vw;
+    text-align: center;
+    padding-top: 2vh;
+}
+
+.othercat {
+    width: 22vw;
+    height: 4.5vh;
+    background: white;
+    color: #333;
+    margin: 0.8vh 0;
+    border-radius: 0.5vh;
+    font-size: 1.8vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.othercat:hover {
+    background: #f0f0f0;
+    font-weight: 600;
+}
+
+/*  Tablet  */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        width: 90vw;
+        height: 90vh;
+    }
+
+    .imageside,
+    .text {
+        width: 100%;
+        height: 45vh;
+    }
+
+    .inputtext,
+    button,
+    .othercat,
+    .others {
+        width: 60vw;
+    }
+
+    .text img {
+        width: 15vw;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        height: 95vh;
+    }
+
+    .imageside {
+        height: 35vh;
+        padding: 4vh 5vw;
+    }
+
+    .imageside h2 {
+        font-size: 5vh;
+    }
+
+    .text {
+        height: 60vh;
+    }
+
+    .inputtext,
+    button,
+    .othercat,
+    .others {
+        width: 75vw;
+        font-size: 2vh;
+    }
+
+    .text img {
+        width: 22vw;
+    }
+
+}
+@media (max-width: 600px) {
+
+
+    .imageside {
+        display: none;
+    }
+
+
+    .container {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .text {
+        width: 90vw;
+        height: auto;
+        min-height: 70vh;
+        border-radius: 2vh;
+        padding: 5vh 5vw;
+        justify-content: center;
+    }
+
+
+    .text img {
+        width: 30vw;
+        margin-bottom: 4vh;
+    }
+
+
+    .inputtext,
+    button,
+    .othercat,
+    .others {
+        width: 80vw;
+        font-size: 2vh;
+    }
+
+    button {
+        height: 5.5vh;
+    }
+}

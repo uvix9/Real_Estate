@@ -1,0 +1,131 @@
+.lookingfor {
+    width: 80vw;
+    height: 50vh;
+    margin-top: 10vh;
+}
+.lookingfor-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buy{
+    width: 40vw;
+    height: 40vh;
+    transition: transform 0.3s ease;
+}
+.rent {
+    width: 40vw;
+    height: 40vh;
+    transition: transform 0.3s ease;
+}
+.buy img,
+.rent img {
+    width: 40vw;
+    height: 40vh;
+    border: 1px solid white;
+}
+.buy h1,
+.rent h1 {
+    margin-top: -23vh;
+    margin-left: 17vw;
+    color: red;
+}
+.buy:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.rent:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+@media screen and (max-width: 600px) {
+
+.lookingfor {
+    width: 40vw;
+    height: 50vh;
+    margin-top: 120vh;
+    margin-left: -60vw;
+}
+.lookingfor h2{
+    position: absolute;
+    left: 65vw;
+    top: 389vh;
+}
+.lookingfor-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.buy{
+    transition: transform 0.3s ease;
+}
+.rent {
+    width: 40vw;
+    height: 40vh;
+    transition: transform 0.3s ease;
+}
+.buy img,
+.rent img {
+    width: 80vw;
+    height: 40vh;
+    border: 1px solid white;
+}
+.buy h1,
+.rent h1 {
+    margin-top: -23vh;
+    margin-left: 35vw;
+    color: red;
+}
+.buy:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.rent:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+}
+
+@media screen and (max-width: 900px) and (min-width: 601) {
+.lookingfor {
+    width: 80vw;
+    height: 50vh;
+    margin-top: 40vh;
+}
+.lookingfor-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buy{
+    width: 40vw;
+    height: 40vh;
+    transition: transform 0.3s ease;
+}
+.rent {
+    width: 40vw;
+    height: 40vh;
+    transition: transform 0.3s ease;
+}
+.buy img,
+.rent img {
+    width: 40vw;
+    height: 40vh;
+    border: 1px solid white;
+}
+.buy h1,
+.rent h1 {
+    margin-top: -23vh;
+    margin-left: 17vw;
+    color: red;
+}
+.buy:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.rent:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+}

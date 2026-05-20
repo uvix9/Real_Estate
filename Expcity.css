@@ -1,0 +1,162 @@
+#Explore-Props {
+    width: 100vw;
+    padding: 8vh 2vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Explore-Props h2 {
+    font-size: 3vh;
+    color: #f4f4f4;
+    margin-bottom: 4vh;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.card-container {
+    width: 90vw;
+    display: grid;
+    gap: 4vh 2vw;
+    grid-template-columns: repeat(auto-fit, minmax(20vw, 1fr));
+}
+
+.city-card {
+    display: flex;
+    align-items: center;
+    padding: 2vh 2vw;
+    border-radius: 2vh;
+    box-shadow: 10px 10px 0px 0px #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #fff;
+    
+    cursor: pointer;
+    background-color: rgb(210, 210, 210);
+}
+
+.city-card img {
+    width: 10vw;
+    height: 10vw;
+    min-width: 8vh;
+    min-height: 8vh;
+    border-radius: 1.5vh;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.city-info {
+    margin-left: 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #1f2f46;
+    background-color: rgb(27, 27, 27, 0);
+}
+
+.city-info h3 {
+    font-size: 2vh;
+    margin-bottom: 0.5vh;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 800;
+    background-color: rgb(27, 27, 27, 0);
+}
+
+.city-info p {
+    font-size: 1.7vh;
+    text-decoration: none;
+    background-color: rgb(27, 27, 27, 0);
+}
+
+.city-card:hover {
+    transform: translateY(-1vh);
+}
+
+@media (max-width: 1024px) {
+    #Explore-Props h2 {
+        font-size: 2.5vh;  
+    }
+    .city-card img {
+        width: 12vw;
+        height: 12vw;
+    }
+    .card-container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .city-info h3 {
+        font-size: 1.8vh;
+    }
+
+    .city-info p {
+        font-size: 1.5vh;
+    }
+}
+
+@media (max-width: 600px) {
+    #Explore-Props {
+        padding: 6vh 3vw;
+        width: 100vw;
+        
+    }
+    #Explore-Props h2 {
+        margin-left: -20vw;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr 1fr;
+        margin-left: -20vw;
+        gap: 2vh 5vw;
+    }
+
+    .city-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 2vh 1.5vw;
+    }
+
+    .city-card img {
+        width: 15vw;
+        height: 15vw;
+        margin-bottom: 1.5vh;
+    }
+
+    .city-info {
+        margin-left: 0;
+    }
+
+    .city-info h3 {
+        font-size: 2vh;
+    }
+
+    .city-info p {
+        font-size: 1.7vh;
+    }
+}
+
+@media (max-width: 600px) {
+    #Explore-Props {
+        margin-left: 22vw; 
+    }
+    #Explore-Props h2 {
+        font-size: 2.5vh;
+    }
+    .card {
+        width: 20vw;
+    }
+    .city-card img {
+        width: 18vw;
+        height: 18vw;
+    }
+
+    .city-info h3 {
+        font-size: 1.8vh;
+    }
+
+    .city-info p {
+        font-size: 1.5vh;
+    }
+   
+}
